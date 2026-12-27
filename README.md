@@ -62,3 +62,4 @@ Spend the first week with clipboard history pinned to a hotkey and nothing else.
 Launchbar 6 Pro is a commercial product of its respective vendor. Windows is a trademark of Microsoft. This page is an independent write-up and is not affiliated with or endorsed by either party.
 
 <!-- m:90905cd357 -->
+
